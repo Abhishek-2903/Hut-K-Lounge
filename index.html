@@ -1,13 +1,8 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-
-<!-- ═══════════════════════════════════════════════
-     SEO: PRIMARY META TAGS
-═══════════════════════════════════════════════ -->
 <title>Hut K Lounge | Best Momos & Restaurant in Govindpuram, Ghaziabad</title>
 <meta name="description" content="Hut K Lounge — Govindpuram, Ghaziabad's favourite restaurant for Momos, Indian, Chinese & Tandoori food. Explore our full menu with prices. Order on Zomato or call 9333933351.">
 <meta name="keywords" content="Hut K Lounge, momos Govindpuram, restaurant Ghaziabad, best momos Ghaziabad, Chinese food Govindpuram, tandoori Ghaziabad, Indian restaurant Govindpuram, biryani Ghaziabad, Hut K menu, Reliance Signature Street restaurant">
@@ -15,10 +10,6 @@
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#1A1410">
 <link rel="canonical" href="https://www.hutkloungemenu.in/">
-
-<!-- ═══════════════════════════════════════════════
-     SEO: OPEN GRAPH (WhatsApp / Facebook previews)
-═══════════════════════════════════════════════ -->
 <meta property="og:type" content="restaurant">
 <meta property="og:title" content="Hut K Lounge | Best Momos & Restaurant in Govindpuram, Ghaziabad">
 <meta property="og:description" content="Authentic Indian, Chinese & Tandoori food. Famous for Momos, Biryani & Chaap. Located at Reliance Signature Street, Govindpuram, Ghaziabad.">
@@ -28,12 +19,6 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Hut K Lounge | Govindpuram, Ghaziabad">
 <meta name="twitter:description" content="Best Momos, Biryani, Tandoori & Chinese food in Govindpuram. Full menu with prices.">
-
-<!-- ═══════════════════════════════════════════════
-     SEO: STRUCTURED DATA — Google Rich Results
-     Tells Google your business name, address, phone,
-     cuisine type and rating for Knowledge Panel
-═══════════════════════════════════════════════ -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -51,21 +36,13 @@
     "addressCountry": "IN",
     "postalCode": "201013"
   },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": "28.6892",
-    "longitude": "77.4538"
-  },
+  "geo": { "@type": "GeoCoordinates", "latitude": "28.6892", "longitude": "77.4538" },
   "servesCuisine": ["Indian", "Chinese", "Tandoori", "Mughlai", "Momos"],
   "priceRange": "₹₹",
   "hasMap": "https://www.google.com/search?kgmid=%2Fg%2F11csbs5wv1",
-  "sameAs": [
-    "https://www.zomato.com",
-    "https://www.google.com/search?kgmid=%2Fg%2F11csbs5wv1"
-  ]
+  "sameAs": ["https://www.zomato.com","https://www.google.com/search?kgmid=%2Fg%2F11csbs5wv1"]
 }
 </script>
-
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -77,15 +54,18 @@
   html { scroll-behavior: smooth; }
   body { background: var(--cream); color: var(--dark); font-family: 'DM Sans', sans-serif; font-weight: 300; line-height: 1.6; overflow-x: hidden; }
 
-  /* HERO */
+  /* ══════════════ HERO ══════════════ */
   header { min-height: 100svh; display: grid; place-items: center; text-align: center; position: relative; background: var(--dark); overflow: hidden; }
   header::before {
-    content: ''; position: absolute; inset: 0;
-    background: radial-gradient(ellipse 80% 60% at 50% 40%, rgba(139,69,19,.35) 0%, transparent 70%),
-      repeating-linear-gradient(0deg, transparent, transparent 60px, rgba(255,255,255,.015) 60px, rgba(255,255,255,.015) 61px),
-      repeating-linear-gradient(90deg, transparent, transparent 60px, rgba(255,255,255,.015) 60px, rgba(255,255,255,.015) 61px);
+    content: ''; position: absolute; inset: 0; z-index: 1;
+    background:
+      rgba(26,20,16,.65),
+      radial-gradient(ellipse 80% 60% at 50% 40%, rgba(139,69,19,.32) 0%, transparent 70%),
+      repeating-linear-gradient(0deg, transparent, transparent 60px, rgba(255,255,255,.012) 60px, rgba(255,255,255,.012) 61px),
+      repeating-linear-gradient(90deg, transparent, transparent 60px, rgba(255,255,255,.012) 60px, rgba(255,255,255,.012) 61px);
   }
-  .hero-inner { position: relative; z-index: 1; padding: 2rem 1.25rem; width: 100%; }
+  .hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; z-index: 0; }
+  .hero-inner { position: relative; z-index: 2; padding: 2rem 1.25rem; width: 100%; }
   .brand-tag { display: inline-block; font-size: clamp(.6rem, 2.8vw, .72rem); font-weight: 500; letter-spacing: .18em; text-transform: uppercase; color: var(--accent); border: 1px solid rgba(200,121,42,.4); padding: .38rem 1rem; border-radius: 2rem; margin-bottom: 1.75rem; animation: fadeUp .8s ease both; }
   h1 { font-family: 'Cormorant Garamond', serif; font-size: clamp(3rem, 15vw, 8rem); font-weight: 300; color: var(--cream); line-height: 1; letter-spacing: -.01em; animation: fadeUp .8s .15s ease both; }
   h1 em { font-style: italic; color: var(--accent); }
@@ -94,25 +74,122 @@
   .hero-meta a { color: rgba(247,243,238,.7); text-decoration: none; font-size: clamp(.78rem, 3vw, .88rem); letter-spacing: .02em; padding: .6rem 1.1rem; border: 1px solid rgba(247,243,238,.15); border-radius: 2rem; transition: all .2s; white-space: nowrap; }
   .hero-meta a:hover { color: var(--cream); border-color: var(--accent); background: rgba(200,121,42,.15); }
   .hero-meta a.cta { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 500; }
-  .scroll-hint { position: absolute; bottom: 1.75rem; left: 50%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: .45rem; color: rgba(247,243,238,.3); font-size: .62rem; letter-spacing: .15em; text-transform: uppercase; animation: fadeUp .8s .6s ease both; }
+  .scroll-hint { position: absolute; bottom: 1.75rem; left: 50%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: .45rem; color: rgba(247,243,238,.3); font-size: .62rem; letter-spacing: .15em; text-transform: uppercase; animation: fadeUp .8s .6s ease both; z-index: 2; }
   .scroll-line { width: 1px; height: 36px; background: linear-gradient(to bottom, rgba(247,243,238,.3), transparent); animation: scrollPulse 2s ease-in-out infinite; }
 
-  /* NAV */
+  /* ══════════════ IMAGE CAROUSEL ══════════════ */
+  .carousel-wrap {
+    position: relative;
+    background: var(--dark);
+    overflow: hidden;
+    /* Fixed height — comfortable on all screens */
+    height: clamp(220px, 42vw, 480px);
+  }
+
+  /* The sliding track */
+  .carousel-track {
+    display: flex;
+    height: 100%;
+    transition: transform .75s cubic-bezier(.65,0,.35,1);
+    will-change: transform;
+  }
+
+  /* Each slide */
+  .carousel-slide {
+    flex: 0 0 100%;
+    width: 100%;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+  }
+  .carousel-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+    display: block;
+    /* slight dim so text labels are readable */
+    filter: brightness(.82);
+    transition: filter .4s;
+  }
+  .carousel-slide:hover img { filter: brightness(.95); }
+
+  /* Caption badge on each slide */
+  .slide-caption {
+    position: absolute;
+    bottom: 1rem; left: 1.1rem;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(.78rem, 2.5vw, 1rem);
+    font-weight: 300;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: rgba(247,243,238,.82);
+    text-shadow: 0 1px 10px rgba(0,0,0,.55);
+    pointer-events: none;
+  }
+
+  /* Prev / Next arrow buttons */
+  .carousel-btn {
+    position: absolute; top: 50%; transform: translateY(-50%);
+    z-index: 10;
+    background: rgba(26,20,16,.55);
+    border: 1px solid rgba(247,243,238,.18);
+    color: rgba(247,243,238,.85);
+    width: 38px; height: 38px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1rem;
+    transition: background .2s, border-color .2s;
+    -webkit-tap-highlight-color: transparent;
+    backdrop-filter: blur(6px);
+  }
+  .carousel-btn:hover { background: rgba(200,121,42,.7); border-color: var(--accent); }
+  .carousel-btn.prev { left: .85rem; }
+  .carousel-btn.next { right: .85rem; }
+
+  /* Dot indicators */
+  .carousel-dots {
+    position: absolute; bottom: .85rem; left: 50%; transform: translateX(-50%);
+    display: flex; gap: .42rem; z-index: 10;
+  }
+  .carousel-dot {
+    width: 6px; height: 6px; border-radius: 50%;
+    background: rgba(247,243,238,.35);
+    border: none; cursor: pointer; padding: 0;
+    transition: background .25s, transform .25s;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .carousel-dot.active {
+    background: var(--accent);
+    transform: scale(1.35);
+  }
+
+  /* Counter badge top-right */
+  .carousel-counter {
+    position: absolute; top: .85rem; right: .85rem; z-index: 10;
+    font-family: 'DM Sans', sans-serif;
+    font-size: .65rem; font-weight: 400; letter-spacing: .1em;
+    color: rgba(247,243,238,.55);
+    background: rgba(26,20,16,.45);
+    padding: .2rem .55rem; border-radius: 1rem;
+    backdrop-filter: blur(4px);
+  }
+
+  /* ══════════════ NAV ══════════════ */
   nav { position: sticky; top: 0; z-index: 100; background: rgba(247,243,238,.96); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--border); }
   .nav-inner { max-width: 1100px; margin: 0 auto; display: flex; padding: 0 .5rem; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
   .nav-inner::-webkit-scrollbar { display: none; }
   .nav-btn { background: none; border: none; cursor: pointer; padding: .85rem .65rem; font-family: 'DM Sans', sans-serif; font-size: clamp(.64rem, 2.4vw, .76rem); font-weight: 400; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); white-space: nowrap; border-bottom: 2px solid transparent; transition: color .2s, border-color .2s; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
   .nav-btn:hover, .nav-btn.active { color: var(--dark); border-bottom-color: var(--accent); }
 
-  /* MAIN */
+  /* ══════════════ MAIN ══════════════ */
   main { max-width: 1100px; margin: 0 auto; padding: clamp(2rem, 6vw, 5rem) clamp(.9rem, 4vw, 1.5rem); padding-bottom: clamp(5rem, 12vw, 7rem); }
   .section { display: none; }
   .section.active { display: block; }
-
   .section-head { margin-bottom: clamp(1.5rem, 5vw, 3rem); border-bottom: 1px solid var(--border); padding-bottom: 1.1rem; }
   .section-label { font-size: .66rem; font-weight: 500; letter-spacing: .25em; text-transform: uppercase; color: var(--accent); margin-bottom: .4rem; }
   .section-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.8rem, 7vw, 3.5rem); font-weight: 300; color: var(--dark); line-height: 1.1; }
-
   .subsection { margin-bottom: 2.25rem; }
   .subsection-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.15rem, 4vw, 1.5rem); font-weight: 400; margin-bottom: .9rem; padding-bottom: .5rem; border-bottom: 1px dashed var(--border); color: var(--warm); }
 
@@ -171,10 +248,9 @@
     .menu-grid { grid-template-columns: 1fr; }
     .thali-grid { grid-template-columns: 1fr; }
     .bev-grid { grid-template-columns: 1fr 1fr; }
+    .carousel-btn { width: 32px; height: 32px; font-size: .85rem; }
   }
-  @media (max-width: 360px) {
-    .bev-grid { grid-template-columns: 1fr; }
-  }
+  @media (max-width: 360px) { .bev-grid { grid-template-columns: 1fr; } }
   @media (max-width: 768px) {
     .mobile-cta { display: flex; }
     footer { padding-bottom: calc(4rem + 60px); }
@@ -184,7 +260,9 @@
 </head>
 <body>
 
+<!-- ═══ HERO ═══ -->
 <header>
+  
   <div class="hero-inner">
     <div class="brand-tag">Indian · Chinese · Tandoori · Momos</div>
     <h1>Hut <em>K</em><br>Lounge</h1>
@@ -198,6 +276,62 @@
   <div class="scroll-hint"><div class="scroll-line"></div><span>Menu</span></div>
 </header>
 
+<!-- ═══════════════════════════════════════
+     AUTO-SLIDING IMAGE CAROUSEL
+     All 6 restaurant photos cycle every 3.5s
+═══════════════════════════════════════ -->
+<div class="carousel-wrap" id="carousel">
+
+  <!-- Slide track -->
+  <div class="carousel-track" id="carouselTrack">
+
+    <div class="carousel-slide">
+      <img src="https://lh3.googleusercontent.com/d/1pHiDG-OjjWuvJYi1RFYQ9T2oS0EKJ77A"
+           alt="Hut K Lounge — dining area" loading="eager">
+      <span class="slide-caption">Inside — Dining Area</span>
+    </div>
+
+    <div class="carousel-slide">
+      <img src="https://lh3.googleusercontent.com/d/1hb96BdwoPR-5pLBIl0XMYxhHk1ND8q0l"
+           alt="Hut K Lounge — seating view" loading="lazy">
+      <span class="slide-caption">Inside — Seating View</span>
+    </div>
+
+    <div class="carousel-slide">
+      <img src="https://lh3.googleusercontent.com/d/1Hw6jhctxuGH76S7i1-VBpyliWapBliaA"
+           alt="Hut K Lounge — ambiance" loading="lazy">
+      <span class="slide-caption">Inside — Ambiance</span>
+    </div>
+
+    <div class="carousel-slide">
+      <img src="https://lh3.googleusercontent.com/d/1AxwXq57NSJr96Ylclpns8kBm7SSwOsiH"
+           alt="Hut K Lounge — lounge area" loading="lazy">
+      <span class="slide-caption">Inside — Lounge</span>
+    </div>
+
+    <div class="carousel-slide">
+      <img src="https://lh3.googleusercontent.com/d/1GTFBe4Ttw2TJn2CyUZGHOSisA686kqZF"
+           alt="Hut K Lounge — interior" loading="lazy">
+      <span class="slide-caption">Inside — Full View</span>
+    </div>
+
+   
+
+  </div><!-- /track -->
+
+  <!-- Arrows -->
+  <button class="carousel-btn prev" id="prevBtn" aria-label="Previous image">&#8592;</button>
+  <button class="carousel-btn next" id="nextBtn" aria-label="Next image">&#8594;</button>
+
+  <!-- Dots -->
+  <div class="carousel-dots" id="carouselDots"></div>
+
+  <!-- Counter -->
+  <div class="carousel-counter" id="carouselCounter">1 / 6</div>
+
+</div><!-- /carousel-wrap -->
+
+<!-- ═══ NAV ═══ -->
 <nav id="menu" aria-label="Menu categories">
   <div class="nav-inner">
     <button class="nav-btn active" onclick="showSection('starters',this)">Starters</button>
@@ -568,13 +702,13 @@
   <p style="margin-top:1rem;font-size:.68rem;opacity:.35">All prices inclusive of taxes · Subject to change without notice</p>
 </footer>
 
-<!-- MOBILE STICKY CTA BAR -->
 <div class="mobile-cta" role="navigation" aria-label="Quick actions">
   <a href="tel:+919333933351" class="mcta-call">📞 Call Us</a>
   <a href="https://zomato.com" target="_blank" rel="noopener" class="mcta-order">🍽️ Order on Zomato</a>
 </div>
 
 <script>
+  /* ── Menu section switcher ── */
   function showSection(id, btn) {
     document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
     document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
@@ -584,6 +718,66 @@
     const nav = document.querySelector('nav');
     setTimeout(() => window.scrollTo({ top: nav.offsetTop + nav.offsetHeight - 1, behavior: 'smooth' }), 100);
   }
+
+  /* ── Carousel ── */
+  (function () {
+    const track   = document.getElementById('carouselTrack');
+    const slides  = track.querySelectorAll('.carousel-slide');
+    const dotsEl  = document.getElementById('carouselDots');
+    const counter = document.getElementById('carouselCounter');
+    const total   = slides.length;
+    let current   = 0;
+    let timer;
+
+    /* Build dots */
+    slides.forEach(function(_, i) {
+      var d = document.createElement('button');
+      d.className = 'carousel-dot' + (i === 0 ? ' active' : '');
+      d.setAttribute('aria-label', 'Go to slide ' + (i + 1));
+      d.addEventListener('click', function() { goTo(i); resetTimer(); });
+      dotsEl.appendChild(d);
+    });
+
+    function updateUI() {
+      track.style.transform = 'translateX(-' + (current * 100) + '%)';
+      dotsEl.querySelectorAll('.carousel-dot').forEach(function(d, i) {
+        d.classList.toggle('active', i === current);
+      });
+      counter.textContent = (current + 1) + ' / ' + total;
+    }
+
+    function goTo(n) {
+      current = (n + total) % total;
+      updateUI();
+    }
+
+    function next() { goTo(current + 1); }
+    function prev() { goTo(current - 1); }
+
+    function resetTimer() {
+      clearInterval(timer);
+      timer = setInterval(next, 3500);
+    }
+
+    document.getElementById('nextBtn').addEventListener('click', function() { next(); resetTimer(); });
+    document.getElementById('prevBtn').addEventListener('click', function() { prev(); resetTimer(); });
+
+    /* Touch / swipe support */
+    var startX = 0;
+    track.addEventListener('touchstart', function(e) { startX = e.touches[0].clientX; }, { passive: true });
+    track.addEventListener('touchend', function(e) {
+      var diff = startX - e.changedTouches[0].clientX;
+      if (Math.abs(diff) > 40) { diff > 0 ? next() : prev(); resetTimer(); }
+    }, { passive: true });
+
+    /* Pause on hover */
+    document.getElementById('carousel').addEventListener('mouseenter', function() { clearInterval(timer); });
+    document.getElementById('carousel').addEventListener('mouseleave', resetTimer);
+
+    /* Start */
+    updateUI();
+    resetTimer();
+  })();
 </script>
 </body>
 </html>
